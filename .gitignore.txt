@@ -1,0 +1,15 @@
+*.html
+lab3_mt/impl*/
+*.xml
+.built_status
+.run_manager.ini
+.recovery
+.spread_sheet.ini
+.spreadsheet_view.ini
+*.dir/
+*.log
+*.tcl
+*.ccl
+*.srp
+*.dmp
+._Real_._Math.vhd

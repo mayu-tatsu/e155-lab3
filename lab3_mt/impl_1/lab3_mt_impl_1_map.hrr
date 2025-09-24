@@ -1,0 +1,47 @@
+---------------------------------------------------
+Report for cell lab3_mt
+   Instance path: lab3_mt
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	         96        100.0
+                               LUTGATE	         62        100.0
+                                LUTCCU	         34        100.0
+                                 IOBUF	         18        100.0
+                                PFUREG	         62        100.0
+SUB MODULES
+                                  cell	      count    LUT4 Usage(%)
+                               clk_gen	          1        46.9
+                                keypad	          1        40.6
+                           sev_seg_sel	          1         2.1
+                          synchronizer	          1         0.0
+---------------------------------------------------
+Report for cell keypad
+   Instance path: lab3_mt/keypad_input
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	         39        40.6
+                               LUTGATE	         39        62.9
+                                PFUREG	         20        32.3
+---------------------------------------------------
+Report for cell sev_seg_sel
+   Instance path: lab3_mt/selector
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	          2         2.1
+                               LUTGATE	          2         3.2
+                                PFUREG	          1         1.6
+---------------------------------------------------
+Report for cell synchronizer
+   Instance path: lab3_mt/sync
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                PFUREG	          8        12.9
+---------------------------------------------------
+Report for cell clk_gen
+   Instance path: lab3_mt/clk_generation
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  LUT4	         45        46.9
+                               LUTGATE	         11        17.7
+                                LUTCCU	         34        100.0
+                                PFUREG	         33        53.2
